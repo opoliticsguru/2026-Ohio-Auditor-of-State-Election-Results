@@ -211,60 +211,6 @@
                         <th scope="row">Margin</th>\
                         <td>' + (feature.properties['Aud Margin'] !== null ? autolinker.link(String(feature.properties['Aud Margin']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['2024 Margin'] !== null ? autolinker.link(String(feature.properties['2024 Margin']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['2024 Pres Margin'] !== null ? autolinker.link(String(feature.properties['2024 Pres Margin']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Gov Swing'] !== null ? autolinker.link(String(feature.properties['Gov Swing']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Gov Swing Color'] !== null ? autolinker.link(String(feature.properties['Gov Swing Color']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['AG Swing'] !== null ? autolinker.link(String(feature.properties['AG Swing']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['AG Swing Color'] !== null ? autolinker.link(String(feature.properties['AG Swing Color']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Aud Swing'] !== null ? autolinker.link(String(feature.properties['Aud Swing']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Aud Swing Color'] !== null ? autolinker.link(String(feature.properties['Aud Swing Color']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['SoS Swing'] !== null ? autolinker.link(String(feature.properties['SoS Swing']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['SoS Swing Color'] !== null ? autolinker.link(String(feature.properties['SoS Swing Color']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Tre Swing'] !== null ? autolinker.link(String(feature.properties['Tre Swing']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['Tre Swing Color'] !== null ? autolinker.link(String(feature.properties['Tre Swing Color']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['SC1 Swing'] !== null ? autolinker.link(String(feature.properties['SC1 Swing']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['SC1 Swing Color'] !== null ? autolinker.link(String(feature.properties['SC1 Swing Color']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['SC2 Swing'] !== null ? autolinker.link(String(feature.properties['SC2 Swing']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['SC2 Swing Color'] !== null ? autolinker.link(String(feature.properties['SC2 Swing Color']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['US Sen Swing'] !== null ? autolinker.link(String(feature.properties['US Sen Swing']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['US Sen Swing Color'] !== null ? autolinker.link(String(feature.properties['US Sen Swing Color']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
                 </table>';
             var content = removeEmptyRowsFromPopupContent(popupContent, feature);
 			layer.on('popupopen', function(e) {
